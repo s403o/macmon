@@ -1,0 +1,10 @@
+# Compiled binary
+/macmon
+
+# Go build and test artifacts
+*.test
+*.out
+/dist/
+
+# macOS
+.DS_Store
